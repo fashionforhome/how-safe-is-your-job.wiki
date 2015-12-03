@@ -8,7 +8,7 @@
 * Bower
 * Browserify
 * UglifyJS
-* jQUery
+* jQuery
 * Bootstrap
 * Handlebars
 * Underscore.js
