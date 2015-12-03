@@ -1,0 +1,32 @@
+To deploy "How safe is your job?" you will need a web server and a few other things:
+
+### Requirements
+
+1. [A web server (no PHP needed)](https://httpd.apache.org/)
+2. [NPM](https://www.npmjs.com/)
+3. [grunt-cli](https://www.npmjs.com/package/grunt-cli)
+
+
+####How to install NPM and grunt-cli on a unix system:
+
+##### Install npm:
+`sudo apt-get update`
+ 
+`sudo apt-get install nodejs`
+
+`sudo apt-get install npm`
+
+##### Install grunt-cli globally:
+`sudo npm install -g grunt-cli`
+
+
+
+### Build the frontend:
+
+To build the frontend you need to install the NPM dependencies and run Grunt afterwards. See our configured [Grunt tasks](https://github.com/fashionforhome/how-safe-is-your-job/wiki/Grunt-tasks).
+
+`cd /<how-safe-is-your-job>/frontend`
+
+`npm install`
+
+`grunt `
