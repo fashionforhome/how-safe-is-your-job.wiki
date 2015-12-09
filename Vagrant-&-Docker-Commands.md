@@ -7,10 +7,10 @@ This page contains useful commands for working with Vagrant and Docker
 #####Connect to vagrant machine
 	vagrant ssh
 
-#####Vagrant dir:
+#####Vagrant dir
 	cd /vagrant/
 
-#####Check which containers are running:
+#####Check which containers are running
 	sudo docker ps
 
 #####Build all containers
